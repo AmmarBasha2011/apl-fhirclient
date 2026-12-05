@@ -1,0 +1,20 @@
+{
+  "name": "fhirclient",
+  "package": "fhirclient",
+  "version": "1.0.0",
+  "title": "مكتبة fhirclient — مكتبة fhirclient للغة APL للغة APL",
+  "description": "مكتبة fhirclient للغة APL. كلمات عربية للغة APL تلف حزمة fhirclient.",
+  "entry": "fhirclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fhirclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fhirclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fhirclient"
+}
