@@ -3,7 +3,7 @@
  "package": "fhirclient",
  "version": "1.0.0",
  "title": "مكتبة fhirclient للغة APL",
- "description": "مكتبة fhirclient للغة APL. كلمات عربية للغة APL تلف حزمة fhirclient.",
+ "description": "التعامل مع خوادم FHIR الطبية بأسماء عربية: مصادقة SMART وروابط التفويض.",
  "entry": "fhirclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
